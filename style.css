@@ -1,0 +1,149 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: aliceblue;
+    margin: 0;
+    padding: 20px;
+    transition: 0.3s;
+}
+.container {
+    max-width: 650px;
+    margin: auto;
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 0 10px gray;
+    transition: 0.3s;
+}
+.top-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+h1 {
+    color: darkslategray;
+    font-size: 25px;
+}
+h2 {
+    color: darkslategray;
+}
+label {
+    display: block;
+    margin-top: 18px;
+    font-weight: bold;
+}
+input[type="number"] {
+    width: 100%;
+    padding: 10px;
+    margin-top: 7px;
+    box-sizing: border-box;
+    border: 1px solid gray;
+    border-radius: 5px;
+    font-size: 16px;
+}
+input[type="range"] {
+    width: 100%;
+    margin-top: 12px;
+    cursor: pointer;
+    accent-color: steelblue;
+}
+.buttons {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+button {
+    flex: 1;
+    min-width: 100px;
+    padding: 12px;
+    background-color: steelblue;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+button:hover {
+    background-color: darkslategray;
+}
+.theme-button {
+    flex: 0 0 auto;
+}
+.results {
+    margin-top: 25px;
+    padding: 15px;
+    background-color: honeydew;
+    border-radius: 8px;
+}
+.results h2 {
+    color: forestgreen;
+}
+.results p {
+    font-size: 16px;
+}
+canvas {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid gray;
+    border-radius: 5px;
+    background-color: white;
+}
+.note {
+    color: gray;
+    font-size: 13px;
+    margin-top: 12px;
+}
+body.dark {
+    background-color: black;
+}
+body.dark .container {
+    background-color: darkslategray;
+    box-shadow: 0 0 10px black;
+}
+body.dark h1,
+body.dark h2,
+body.dark label {
+    color: aliceblue;
+}
+body.dark .results {
+    background-color: darkgreen;
+    color: white;
+}
+body.dark .results h2 {
+    color: aquamarine;
+}
+body.dark input[type="number"] {
+    background-color: darkslategray;
+    color: white;
+    border-color: slategray;
+}
+body.dark canvas {
+    border-color: slategray;
+}
+body.dark .note {
+    color: silver;
+}
+@media (max-width: 500px) {
+    body {
+        padding: 10px;
+    }
+    .container {
+        padding: 15px;
+    }
+    .top-bar {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    h1 {
+        font-size: 22px;
+        text-align: center;
+    }
+    .theme-button {
+        width: 100%;
+    }
+    .buttons button {
+        min-width: 90px;
+    }
+}
