@@ -32,7 +32,8 @@ label {
     margin-top: 18px;
     font-weight: bold;
 }
-input[type="number"] {
+input[type="number"],
+select {
     width: 100%;
     padding: 10px;
     margin-top: 7px;
@@ -46,6 +47,10 @@ input[type="range"] {
     margin-top: 12px;
     cursor: pointer;
     accent-color: steelblue;
+}
+input[type="checkbox"] {
+    width: auto;
+    cursor: pointer;
 }
 .buttons {
     display: flex;
@@ -69,6 +74,43 @@ button:hover {
 }
 .theme-button {
     flex: 0 0 auto;
+}
+.animation-buttons {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+    flex-wrap: wrap;
+}
+.animation-buttons button {
+    background-color: darkorange;
+}
+.animation-buttons button:hover {
+    background-color: chocolate;
+}
+.air-controls {
+    margin-top: 20px;
+    padding: 15px;
+    background-color: aliceblue;
+    border-radius: 8px;
+}
+.air-controls label {
+    margin-top: 10px;
+}
+.air-controls p {
+    margin-bottom: 0;
+}
+.air-controls input[type="number"] {
+    width: 100%;
+    padding: 10px;
+    margin-top: 7px;
+    box-sizing: border-box;
+    border: 1px solid gray;
+    border-radius: 5px;
+    font-size: 16px;
+}
+.air-note {
+    color: gray;
+    font-size: 12px;
 }
 .results {
     margin-top: 25px;
@@ -114,7 +156,8 @@ body.dark .results {
 body.dark .results h2 {
     color: aquamarine;
 }
-body.dark input[type="number"] {
+body.dark input[type="number"],
+body.dark select {
     background-color: darkslategray;
     color: white;
     border-color: slategray;
@@ -123,6 +166,16 @@ body.dark canvas {
     border-color: slategray;
 }
 body.dark .note {
+    color: silver;
+}
+body.dark .air-controls {
+    background-color: darkslategray;
+    color: white;
+}
+body.dark .air-controls label {
+    color: aliceblue;
+}
+body.dark .air-note {
     color: silver;
 }
 @media (max-width: 500px) {
@@ -143,7 +196,8 @@ body.dark .note {
     .theme-button {
         width: 100%;
     }
-    .buttons button {
+    .buttons button,
+    .animation-buttons button {
         min-width: 90px;
     }
 }
